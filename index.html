@@ -1,23 +1,168 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SPALAX — simple advice for Shopify store owners</title><meta name="description" content="SPALAX turns Shopify, Google Ads and Google Analytics data into simple, prioritized advice for store owners."><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="brand" href="./">SPALAX</a><nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPALAX for Shopify</title>
+<meta name="description" content="SPALAX is a read-only Shopify app that combines your Shopify, Google Ads and GA4 data into a short, prioritized list of evidence-backed recommendations.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%232b1d14'/%3E%3Cellipse cx='19' cy='23' rx='13' ry='9' fill='%23d9a066'/%3E%3Ccircle cx='31' cy='22' r='3' fill='%23f29b9b'/%3E%3Crect x='28' y='26' width='2' height='5' rx='1' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./" aria-label="SPALAX home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2b1d14"/><ellipse cx="19" cy="23" rx="13" ry="9" fill="#d9a066"/><circle cx="31" cy="22" r="3" fill="#f29b9b"/><rect x="28" y="26" width="2" height="5" rx="1" fill="#fff"/></svg>
+    SPALAX</a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a><a href="#principles">Principles</a><a href="#google-data">Google data</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a>
+  </nav>
+</div></header>
+
 <main>
-<h1>Simple advice from your store data</h1>
-<p class="lead">SPALAX is a Shopify app that reads data from your store, Google Ads and Google Analytics 4 and turns it into a short list of clear, prioritized things to check.</p>
-<div class="cards">
-<div class="card"><h3>Read-only</h3><p>SPALAX only reads data. It never changes your products, orders, ads or analytics settings.</p></div>
-<div class="card"><h3>Evidence, not guesses</h3><p>Every piece of advice is based on saved data. When data is missing, the app says so instead of guessing.</p></div>
-<div class="card"><h3>No AI in the engine</h3><p>Advice comes from fixed, tested rules. The same data always gives the same advice.</p></div>
-</div>
-<h2>What it shows</h2>
-<ul>
-<li>Products shoppers can't buy, can't find or that have no description or images.</li>
-<li>Ad spend that brings no sales, and campaigns worth checking.</li>
-<li>Gaps between what your store, Google Ads and Google Analytics report.</li>
-<li>What changed since the last check: fixed by data, back again, still open.</li>
-</ul>
-<h2>Status</h2>
-<p>SPALAX is in development and is not yet available in the Shopify App Store.</p>
-<p class="muted">Questions: <a href="mailto:support@spalax.pro">support@spalax.pro</a></p>
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Your store, ads and analytics, read together. One clear next step.</h1>
+      <p class="lead">SPALAX is an embedded Shopify app. It reads your Shopify orders, your Google Ads campaigns and your Google Analytics 4 traffic side by side, and tells you what to fix first, with the evidence behind every recommendation.</p>
+      <div class="cta">
+        <a class="btn" href="mailto:support@spalax.pro">Write to us</a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <small>In development, not yet on the Shopify App Store. Read-only: SPALAX never changes your store or your ad accounts.</small>
+    </div>
+    <div class="art">
+      <div class="rec" aria-label="Example recommendation">
+        <span class="tag">Do this first</span>
+        <b>Pause spend on “Winter boots – broad”</b>
+        $412 spent in 30 days, 0 orders in Shopify from this campaign’s traffic.
+        <div class="ev">Evidence: Google Ads cost, GA4 sessions by campaign, Shopify orders. Example data.</div>
+      </div>
+      <svg viewBox="0 0 640 420" role="img" aria-label="Illustration: a mole-rat digging tunnels under the ground, connecting three data sources on the surface: Shopify, Google Ads and GA4">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4429"/><stop offset="1" stop-color="#3d2a1c"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d2a1c"/><stop offset="1" stop-color="#2b1d14"/></linearGradient>
+          <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3b07a"/><stop offset="1" stop-color="#b9824f"/></linearGradient>
+        </defs>
+        <!-- surface grass -->
+        <path d="M0 150 Q160 138 320 148 T640 146 V170 H0Z" fill="#5d8a3a"/>
+        <!-- soil layers -->
+        <path d="M0 166 Q160 156 320 166 T640 164 V420 H0Z" fill="url(#g1)"/>
+        <path d="M0 270 Q200 250 380 272 T640 262 V420 H0Z" fill="url(#g2)"/>
+        <g fill="#8a5a38" opacity=".55"><circle cx="60" cy="210" r="6"/><circle cx="140" cy="300" r="9"/><circle cx="560" cy="200" r="7"/><circle cx="600" cy="330" r="11"/><circle cx="250" cy="380" r="8"/><circle cx="470" cy="390" r="6"/></g>
+        <!-- source buildings on surface -->
+        <g>
+          <rect x="58" y="92" width="96" height="58" rx="6" fill="#fffdf8"/><rect x="58" y="92" width="96" height="16" rx="6" fill="#95bf47"/><text x="106" y="134" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#1b1410">Shopify</text>
+          <rect x="272" y="86" width="104" height="64" rx="6" fill="#fffdf8"/><rect x="272" y="86" width="104" height="16" rx="6" fill="#4285f4"/><text x="324" y="132" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#1b1410">Google Ads</text>
+          <rect x="494" y="96" width="88" height="54" rx="6" fill="#fffdf8"/><rect x="494" y="96" width="88" height="16" rx="6" fill="#f9ab00"/><text x="538" y="136" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#1b1410">GA4</text>
+        </g>
+        <!-- tunnels -->
+        <g fill="none" stroke="#1a110b" stroke-width="20" stroke-linecap="round" opacity=".85">
+          <path d="M106 168 C110 230 200 250 280 300"/>
+          <path d="M324 168 C320 220 300 260 300 300"/>
+          <path d="M538 168 C540 240 440 270 360 305"/>
+        </g>
+        <g fill="none" stroke="#f2c14e" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round">
+          <path d="M106 168 C110 230 200 250 280 300"/>
+          <path d="M324 168 C320 220 300 260 300 300"/>
+          <path d="M538 168 C540 240 440 270 360 305"/>
+        </g>
+        <!-- burrow chamber -->
+        <ellipse cx="320" cy="335" rx="120" ry="52" fill="#1a110b"/>
+        <!-- mole rat -->
+        <ellipse cx="318" cy="368" rx="78" ry="10" fill="#0e0905" opacity=".7"/>
+        <path d="M240 345 C240 305 300 296 340 302 C380 306 405 322 408 345 C410 366 380 372 320 372 C262 372 240 364 240 345Z" fill="url(#fur)"/>
+        <path d="M252 352 C280 366 360 368 402 352 C398 366 370 372 320 372 C270 372 250 364 252 352Z" fill="#a06c3e"/>
+        <path d="M262 318 C290 302 350 300 382 314" stroke="#f1c99b" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+        <ellipse cx="408" cy="338" rx="8" ry="7" fill="#f29b9b"/>
+        <rect x="392" y="348" width="5" height="14" rx="2" fill="#fffdf8"/><rect x="398" y="348" width="5" height="12" rx="2" fill="#fffdf8"/>
+        <g stroke="#f1c99b" stroke-width="1.5" stroke-linecap="round"><path d="M404 332 L428 324"/><path d="M405 337 L430 336"/><path d="M404 342 L427 348"/></g>
+        <path d="M268 368 q-6 8 4 8 M300 371 q-6 8 4 8 M350 371 q-4 8 6 7" stroke="#e8a58a" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M242 344 q-16 -2 -18 6" stroke="#c48a58" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <!-- found gem -->
+        <g transform="translate(436 322)"><path d="M0 14 L10 0 H26 L36 14 L18 34Z" fill="#e8452c"/><path d="M0 14 H36 L18 34Z" fill="#b8321d"/><path d="M10 0 L14 14 H22 L26 0" fill="#ff7a5e"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band soil" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p>SPALAX digs where a single dashboard can’t: it lines up what you paid for, who came, and who actually bought.</p>
+    <ol class="steps">
+      <li><div class="n">1</div><h3>Connect with read-only access</h3><p>Install SPALAX from Shopify, then sign in with Google to grant read-only access to your Google Ads account and GA4 property. You can disconnect at any time.</p></li>
+      <li><div class="n">2</div><h3>A deterministic engine checks the evidence</h3><p>Fixed, transparent rules compare spend, traffic and orders across the three sources. No AI makes the decisions, so the same data always gives the same answer.</p></li>
+      <li><div class="n">3</div><h3>You get a short list, in order</h3><p>One thing to do first, then the rest by priority. Each item shows what to check and the numbers it is based on. If the data isn’t enough, SPALAX says so instead of guessing.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="principles">
+  <div class="wrap grid2">
+    <div>
+      <h2>Built on four rules we don’t bend</h2>
+      <div class="rules">
+        <div><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="7" y="15" width="22" height="16" rx="3" fill="#2b1d14"/><path d="M12 15v-4a6 6 0 0 1 12 0v4" stroke="#2b1d14" stroke-width="3" fill="none"/><circle cx="18" cy="23" r="2.5" fill="#f2c14e"/></svg><div><h3>Read-only, always</h3><p>SPALAX never edits products, orders, campaigns, budgets or bids. It only reads, and you make every change yourself.</p></div></div>
+        <div><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="5" y="5" width="26" height="26" rx="5" fill="#f2c14e"/><path d="M11 13h14M11 18h14M11 23h8" stroke="#2b1d14" stroke-width="3" stroke-linecap="round"/></svg><div><h3>Deterministic, not generative</h3><p>Recommendations come from explicit rules you can audit, not from a language model. No AI is used to decide what you should do.</p></div></div>
+        <div><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="15" cy="15" r="9" stroke="#2b1d14" stroke-width="3.5" fill="none"/><path d="M22 22l8 8" stroke="#e8452c" stroke-width="4" stroke-linecap="round"/></svg><div><h3>Evidence over assumptions</h3><p>Every recommendation lists the figures and sources behind it, so you can verify it in Shopify, Google Ads or GA4 yourself.</p></div></div>
+        <div><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="13" stroke="#2b1d14" stroke-width="3.5" fill="none"/><path d="M18 11v9" stroke="#2b1d14" stroke-width="3.5" stroke-linecap="round"/><circle cx="18" cy="25.5" r="2.2" fill="#2b1d14"/></svg><div><h3>Missing is not zero</h3><p>A gap in tracking is reported as a gap, never treated as “no sales”. When the evidence is too thin, SPALAX declines to draw a conclusion.</p></div></div>
+      </div>
+    </div>
+    <div>
+      <h2>What you see inside Shopify</h2>
+      <p>A single screen in your Shopify admin with a numbered list of things to check. SPALAX looks for products shoppers can’t buy or find, ad spend that brings no sales, gaps between what Shopify, Google Ads and GA4 report, and what changed since the last check.</p>
+      <div class="list" role="list" aria-label="Example list of recommendations">
+        <div class="row" role="listitem"><span class="i">1</span><div><b>Pause spend on “Winter boots – broad”</b><div class="s">Check: $412 spent in 30 days, no orders from this campaign</div></div><span class="c">Ads</span></div>
+        <div class="row" role="listitem"><span class="i">2</span><div><b>“Wool socks” is advertised but out of stock</b><div class="s">Check: inventory is 0 at every location</div></div><span class="c">Product</span></div>
+        <div class="row" role="listitem"><span class="i">3</span><div><b>GA4 reports 38% fewer purchases than Shopify</b><div class="s">Check: purchase tracking on checkout</div></div><span class="c">Data gap</span></div>
+        <div class="row" role="listitem"><span class="i">4</span><div><b>Fixed since last check: “Gift card” has images now</b><div class="s">Confirmed by data, no action needed</div></div><span class="c">Changed</span></div>
+      </div>
+      <p class="note">Example data for illustration.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band clay" id="google-data">
+  <div class="wrap">
+    <h2>What SPALAX reads from Google, and why</h2>
+    <p>When you sign in with Google, SPALAX asks only for the access it needs to compare ad spend and traffic with your Shopify sales. Google user data is used solely to show you recommendations inside the app.</p>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Source</th><th>Access requested</th><th>What we read</th><th>What we never do</th></tr></thead>
+      <tbody>
+        <tr><td>Google Ads</td><td><code>https://www.googleapis.com/auth/adwords</code></td><td>Account settings, campaigns, spend, conversions and performance metrics. Used read-only.</td><td>Create, edit or pause campaigns; change budgets or bids</td></tr>
+        <tr><td>Google Analytics 4</td><td><code>https://www.googleapis.com/auth/analytics.readonly</code></td><td>Property settings and aggregated reports: sessions, traffic sources, landing pages, ecommerce totals</td><td>Change property settings or send data into GA4</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:24px">SPALAX’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Details are in our <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap grid2">
+    <div>
+      <h2>Questions</h2>
+      <p>Short answers. If something is missing, write to us.</p>
+    </div>
+    <div>
+      <details><summary>Can SPALAX change anything in my store or ad account?</summary><p>No. It reads products, inventory, locations, orders and returns from Shopify, and reports from Google Ads and GA4. It never changes products, orders, ads or analytics settings.</p></details>
+      <details><summary>Does SPALAX use AI to make recommendations?</summary><p>No. The engine is rule-based and deterministic. The same data produces the same recommendations, and each one shows its evidence.</p></details>
+      <details><summary>Do you sell or share my data?</summary><p>No. We don’t sell data, don’t use it for advertising, don’t share it with other stores and don’t use it to train AI models. Shoppers’ names, emails, phone numbers and addresses are not saved. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
+      <details><summary>How do I disconnect Google?</summary><p>Remove SPALAX at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Uninstalling the app from Shopify also stops all access.</p></details>
+      <details><summary>Is it available now?</summary><p>SPALAX is in development and not yet on the Shopify App Store. Questions: <a href="mailto:support@spalax.pro">support@spalax.pro</a>.</p></details>
+    </div>
+  </div>
+</section>
 </main>
-<footer>© 2026 SPALAX · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: <a href="mailto:support@spalax.pro">support@spalax.pro</a></footer></body></html>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./" style="color:#f3ebe0">SPALAX</a>
+      <p style="margin-top:10px">Shopify + Google Ads + GA4, read together.<br>Contact: <a href="mailto:support@spalax.pro">support@spalax.pro</a></p>
+    </div>
+    <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="#google-data">Google data use</a></nav>
+    <p style="width:100%;margin:0;font-size:14px">© 2026 SPALAX. Shopify is a trademark of Shopify Inc. Google Ads and Google Analytics are trademarks of Google LLC. SPALAX is not affiliated with or endorsed by either.</p>
+  </div>
+</footer>
+</body>
+</html>
